@@ -1,3 +1,3 @@
-Welcome to the remote_eyes wiki!
+###Wiki Pages
 
-Getting started with Intel Edison
+[Getting started with Intel Edison](https://github.com/tzewantp/remote_eyes/wiki/Getting-started-with-Intel-Edison)
