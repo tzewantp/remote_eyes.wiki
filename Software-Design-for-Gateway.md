@@ -7,4 +7,4 @@ A simple example has been written to test out this approach. This example consis
 
 Refer to this block diagram:
 
-![https://github.com/tzewantp/remote_eyes/blob/master/software_design_for_gateway.jpg](Software Design)
+![Software Design](https://github.com/tzewantp/remote_eyes/blob/master/software_design_for_gateway.jpg)
